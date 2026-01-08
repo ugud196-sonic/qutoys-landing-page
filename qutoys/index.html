@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUTOYS | The Signature Collection</title>
+    <style>
+        /* --- 核心基础设置 --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        body { 
+            background-color: #050505; 
+            color: #fff; 
+            padding-bottom: 80px;
+        }
+
+        /* --- 顶部标题区 --- */
+        header {
+            text-align: center;
+            padding: 50px 20px 40px;
+            background: linear-gradient(to bottom, #0a0a0a, #050505);
+        }
+        
+        /* Logo 图片样式 (100px) */
+        .header-logo-img {
+            height: 100px;
+            width: auto;
+            margin-bottom: 25px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* 英文主标题 */
+        h1 { 
+            font-size: 3rem; 
+            font-weight: 800; 
+            margin: 0;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+        
+        /* 金色高亮特效 */
+        .highlight {
+            background: linear-gradient(90deg, #D4AF37, #F6E27A, #D4AF37);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-style: italic;
+            animation: shine 3s linear infinite;
+        }
+        
+        @keyframes shine { to { background-position: 200% center; } }
+
+        /* 副标题 */
+        .subtitle {
+            color: #888;
+            margin-top: 15px;
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        /* --- 画廊网格 --- */
+        .gallery-container {
+            max-width: 1400px; margin: 0 auto; padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        /* --- 单个作品卡片 --- */
+        .card {
+            position: relative;
+            background: #1a1a1a;
+            border-radius: 4px;
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            z-index: 2;
+        }
+
+        .card-img-link { display: block; width: 100%; height: 100%; }
+        .card img {
+            width: 100%; height: 100%; object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .card:hover img { transform: scale(1.08); }
+
+        /* --- 遮罩层 & 信息 --- */
+        .overlay {
+            position: absolute; bottom: 0; left: 0; width: 100%;
+            background: linear-gradient(to top, rgba(0,0,0,0.95) 10%, rgba(0,0,0,0.6) 50%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end;
+            padding: 20px;
+            padding-top: 60px;
+            opacity: 0; transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .card:hover .overlay { opacity: 1; }
+        @media (max-width: 768px) { 
+            .overlay { opacity: 1; background: linear-gradient(to top, rgba(0,0,0,0.9), transparent 50%); } 
+            h1 { font-size: 2rem; }
+            .header-logo-img { height: 70px; }
+        }
+
+        .creator-name {
+            color: #fff; font-size: 1.2rem; font-weight: 800; text-transform: uppercase;
+            margin-bottom: 4px; transform: translateY(10px); transition: transform 0.3s ease;
+        }
+        .card:hover .creator-name { transform: translateY(0); }
+
+        .creator-id {
+            color: #00E5FF; font-size: 0.9rem; text-decoration: none; font-weight: 600;
+            display: inline-block; pointer-events: auto;
+            transform: translateY(10px); transition: transform 0.3s ease 0.1s, color 0.2s;
+        }
+        .card:hover .creator-id { transform: translateY(0); }
+        .creator-id:hover { color: #fff; text-shadow: 0 0 8px #00E5FF; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="QUTOYS" class="header-logo-img">
+        <h1>THE <span class="highlight">SIGNATURE</span> SERIES</h1>
+        <p class="subtitle">1:1 Custom Creator Replicas</p>
+    </header>
+
+    <section class="gallery-container">
+        
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/big-dick-buddy-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="bigd.jpg" alt="Big Dick Buddy">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Big Dick Buddy</div>
+                <a href="https://x.com/bigdbuddyxxx" target="_blank" class="creator-id">@bigdbuddyxxx</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/jordan-hung-dick-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="jordan hung.jpg" alt="Jordan Hung">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Jordan Hung</div>
+                <a href="https://x.com/Mr_hung3" target="_blank" class="creator-id">@Mr_hung3</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/clifford-packer-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="cliff packer.jpg" alt="Clifford Packer">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Clifford Packer</div>
+                <a href="https://x.com/cliffpacker1" target="_blank" class="creator-id">@cliffpacker1</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/dr-enzo-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="dr.enzo.jpg" alt="Dr. Enzo">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Dr. Enzo</div>
+                <a href="https://x.com/Dr__Enzo" target="_blank" class="creator-id">@Dr__Enzo</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/dan-benson-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="danbenson.jpg" alt="Dan Benson">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Dan Benson</div>
+                <a href="https://x.com/_danbenson" target="_blank" class="creator-id">@_danbenson</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/gregor-scott-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="gregorscott.jpg" alt="GregorScottxx">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">GregorScottxx</div>
+                <a href="https://x.com/GregorScottxx" target="_blank" class="creator-id">@GregorScottxx</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/jaewon-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="jae.jpg" alt="_jjjaewon">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">_jjjaewon</div>
+                <a href="https://x.com/_jjjaewon" target="_blank" class="creator-id">@_jjjaewon</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/handyman-zlat-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="zlat.jpg" alt="Zlat">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Zlat</div>
+                <a href="https://x.com/ZlatKonchikov/media" target="_blank" class="creator-id">@ZlatKonchikov</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/neeco-lah-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="necco.jpg" alt="Neecolah">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Neecolah</div>
+                <a href="https://x.com/neecolah1" target="_blank" class="creator-id">@neecolah1</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/aagron-xl-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="aag.jpg" alt="Aagron XL">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">Aagron XL</div>
+                <a href="https://x.com/aag_xxl" target="_blank" class="creator-id">@aag_xxl</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://qutoys.com/collections/signature-series/products/cocktopusxxl-replica-dildo?ref=ibny_sLvZf35ob" target="_blank" class="card-img-link">
+                <img src="22.jpg" alt="22:22">
+            </a>
+            <div class="overlay">
+                <div class="creator-name">22:22</div>
+                <a href="https://x.com/CocktopusXXL" target="_blank" class="creator-id">@CocktopusXXL</a>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+</html>
